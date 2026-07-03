@@ -1,9 +1,10 @@
 type Person name: String
 
+static Person x = 1
+
 Person sayHello = [
+    1111
+    2222
+    3333
     ^ "hello, my name is: " + name
 ]
-
-p::Person = Person name: "Bob"
-name = ""
-Person :name
