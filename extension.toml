@@ -1,15 +1,22 @@
-id = "niva"
-name = "Niva"
-description = "Niva Language Support - Smalltalk inspired language with static types and functional leanings"
-version = "0.0.2"
+id = "nin"
+name = "Nin"
+version = "0.1.0"
 schema_version = 1
-authors = ["gavr"]
+description = "Nin Language Support - self hosted niva compiler with lsp"
 repository = "https://github.com/gavr123456789/zed-niva"
+authors = ["gavr"]
+themes = []
+icon_themes = []
+languages = ["languages/niva"]
+capabilities = []
 
-[language_servers.niva]
-name = "Niva Language Server"
-languages = ["niva"]
+[lib]
+kind = "Rust"
+version = "0.0.6"
 
 [grammars.niva]
 repository = "https://github.com/gavr123456789/tree-sitter-niva.git"
-rev = "c4c4ac1db640055bde17cf8f9e33f5bf1d616493"
+rev = "282c669fd182f3a334e1ff11146e985349da5e11"
+
+[language_servers.nin]
+languages = ["niva"]

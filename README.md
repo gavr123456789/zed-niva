@@ -1,29 +1,33 @@
-# Zed ext for niva
+# zed-nin
 
-## Install
-### niva
-The language itself  
-`git clone https://github.com/gavr123456789/Niva`  
-`./gradlew buildJvmNiva` from folder (takes ~2 min to build from scratch because gradle)  
-### vaLSe (niVA Language Server)
-`git clone https://github.com/gavr123456789/vaLSe.git`  
-`./gradlew installDist` from folder (10 sec)  
+zed extension for the self hosted niva compiler and its lsp server
 
-### This extension
-1) git clone https://github.com/gavr123456789/zed-niva.git
-2) open Extensions(Ctrl + Shift + X)
-3) press "Install Dev Extension" button from top right corner
-4) select this folder and wait 30 sec
-You should see this:
-![image](https://github.com/user-attachments/assets/693d6dec-3beb-494f-85d1-90116f29865d)
+## install the server
 
+build the compiler in niva in niva
 
-### Demo
+```sh
+java -jar main.jar build --backend=go
+cp .niva_go/build/niva_go ~/.niva/niva/bin/niva
+```
 
-![image](https://github.com/user-attachments/assets/ce9de880-75a8-4870-8bc6-0601048bc14b)
+## install the extension
 
-# For me
-To update grammar 
-1) update it there https://github.com/gavr123456789/tree-sitter-niva
-2) push
-3) update the commit sha here in extension.toml
+1) open zed
+2) open extensions
+3) press install dev extension
+4) select this folder
+
+the server is started as `niva lsp`
+
+## disable the old extension
+
+if you also have the old `niva` extension installed, disable it or keep this setting
+
+```json
+"languages": {
+  "niva": {
+    "language_servers": ["nin", "!niva"]
+  }
+}
+```

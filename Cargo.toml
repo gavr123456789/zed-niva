@@ -1,12 +1,12 @@
 [package]
-name = "zed_niva"
+name = "zed_nin"
 version = "0.1.0"
 edition = "2021"
 publish = false
 license = "MIT"
 
 [lib]
-path = "src/niva.rs"
+path = "src/nin.rs"
 crate-type = ["cdylib"]
 
 [dependencies]
